@@ -1,141 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <title>SpaceX Dragon</title>
-  <meta charset="UTF-8" />
-  <meta name="description" content="Mars Rovers" />
-  <meta name="author" content="Thomas Wallace" />
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css" />
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the missions, engineering, and discoveries of NASA's Curiosity, Opportunity, and Spirit Mars rovers.">
+  <meta name="author" content="Xavier Givens">
+  <title>Mars Rovers | Exploring the Red Planet</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@700&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
 <body>
-  <header role="banner" class="primary">
-    <h1><a href="index.html">Mars Rovers</a></h1>
-    <h2>Exploring the Red Planet</h2>
-    <nav role="navigation">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="primary" id="home">
+    <h1>Mars Rovers</h1>
+    <p class="tagline">Exploring the Red Planet</p>
+
+    <nav aria-label="Exhibit navigation">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="history.html">Rovers</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Rovers</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
-  <section id="content" class="container">
-    <h2>Welcome to the Red Planet: Exploring Mars with NASA’s Rovers</h2>
-    <p>For decades, NASA has been exploring the mysteries of Mars, sending robotic rovers across its rocky terrain in search of answers to some of humanity’s biggest questions:
-      Is there life beyond Earth? What can Mars teach us about our own planet?
 
-    </p>
-    <p>
-      From the groundbreaking Pathfinder mission in 1997 to the cutting-edge Perseverance rover currently traversing Jezero Crater, these robotic explorers have revolutionized our understanding of the Red Planet. Each mission has built upon the last—testing new technologies, uncovering signs of ancient water, and paving the way for future human exploration.
+  <main id="main" tabindex="-1">
+    <section id="content" class="container">
+      <h2>Welcome to the Red Planet</h2>
+      <p>For decades, NASA has sent robotic rovers across Mars to learn how the planet changed over time and whether its past environments could have supported life. Rovers can travel between sites, take close-up photographs, and examine rocks and soil.</p>
+      <p>Explore three missions that looked for clues in different places. Curiosity studied an ancient lake environment, Opportunity examined minerals shaped by water, and Spirit uncovered an unexpected deposit while driving across Gusev Crater.</p>
+    </section>
 
-    </p>
-    <p>
+    <section id="articles">
+      <div class="container rover-grid">
+        <h2>Rovers</h2>
 
-      This site is your launchpad into the world of NASA’s Mars rovers. Learn about the design and goals of each mission, discover the incredible science they’ve uncovered, and find out how these trailblazing robots are helping write the next chapter in space exploration.
+        <article class="post">
+          <header>
+            <figure>
+              <img
+                src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24543/PIA24543.jpg?fit=clip&amp;h=844&amp;w=1280"
+                alt="Curiosity on rocky ground in front of the layered Mont Mercou outcrop"
+                loading="lazy">
+              <figcaption>
+                <a href="https://science.nasa.gov/photojournal/curiositys-selfie-at-mont-mercou/">Selfie credit: NASA/JPL-Caltech/MSSS</a>
+              </figcaption>
+            </figure>
+            <h3>Curiosity</h3>
+          </header>
 
-    </p>
-  </section>
-  <section id="articles">
-    <div class="container">
-      <h2>Rovers</h2>
-      <article class="post">
-        <header>
-          <figure>
-            <img src="https://assets.codepen.io/7248/curiosity.jpg" alt="A stunning selfie of the Curiosity rover with 'Mont Mercou' in the background, showcasing the Martian terrain." />
-            <figcaption>Curiosity</figcaption>
-          </figure>
-          <h2> <a href="#" rel="bookmark" title="link to this post">Curiosity</a> </h2>
-        </header>
-        <ul>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-        </ul>
-      </article>
-      <article class="post">
-        <header>
-          <figure>
-            <img src="https://assets.codepen.io/7248/opportunity.jpg" alt="Opportunity Rover" />
-            <figcaption>Opportunity</figcaption>
-          </figure>
-          <h2> <a href="#" rel="bookmark" title="link to this post">Opportunity</a> </h2>
-        </header>
-        <ul>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-        </ul>
-      </article>
-      <article class="post">
-        <header>
-          <figure>
-            <img src="https://assets.codepen.io/7248/spirit-rover.jpg" alt="Spirit" />
-            <figcaption>Spirit</figcaption>
-          </figure>
-          <h2> <a href="#" rel="bookmark" title="link to this post">Spirit</a> </h2>
-        </header>
-        <ul>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae placeat voluptas fuga recusandae quibusdam tempore beatae nihil consequatur nostrum et.</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-  <section id="hero" class="container">
-    <img src="https://assets.codepen.io/7248/launch.webp" alt="Launch" class="img-center" />
-  </section>
-  <aside role="complementary">
-    <div class="container">
-      <article class="widget">
-        <header>
-          <h2>Background</h2>
-        </header>
-        <p>
-    The NASA Mars rover program is a pioneering effort to explore the Red Planet using robotic vehicles designed to traverse its surface and conduct scientific experiments. Beginning with Sojourner in 1997, the program has since launched a series of increasingly advanced rovers, including Spirit, Opportunity, Curiosity, and Perseverance. Each mission has contributed vital data about Mars’ geology, climate, and potential for past or present life.
-  </p>
-        <footer>Widget Footer</footer>
-      </article>
-      <article class="widget overview">
-        <header>
-          <h2>Launch Dates</h2>
-        </header>
+          <p>Curiosity was sent to find out whether Mars once had the conditions to support microbial life.</p>
+          <ul>
+            <li><strong>Launch and landing.</strong> Launched November 26, 2011, and landed in Gale Crater on August 6, 2012.</li>
+            <li><strong>Discovery.</strong> Rock samples at Yellowknife Bay contained evidence of an ancient freshwater lake that could have supported microbes.</li>
+            <li><strong>Design.</strong> A drill on its robotic arm collects powdered rock for analysis in instruments inside the rover.</li>
+          </ul>
+          <p><a href="https://science.nasa.gov/mission/msl-curiosity/">NASA’s Curiosity mission</a></p>
+        </article>
+
+        <article class="post">
+          <header>
+            <figure>
+              <img
+                src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08814/PIA08814.jpg?crop=faces%2Cfocalpoint&amp;fit=clip&amp;h=1012&amp;w=3536"
+                alt="Illustration of Opportunity placed on the rim of Victoria Crater to show its scale"
+                loading="lazy">
+              <figcaption>
+                <a href="https://science.nasa.gov/photojournal/superimposed-rover-on-rim-of-victoria-crater-artist-concept/">Illustration credit: NASA/JPL-Solar System Visualization Team</a>
+              </figcaption>
+            </figure>
+            <h3>Opportunity</h3>
+          </header>
+
+          <p>Opportunity explored the plains of Meridiani Planum for signs of past liquid water, far exceeding its planned 90-day mission.</p>
+          <ul>
+            <li><strong>Launch and landing.</strong> Launched July 7, 2003, and landed in Eagle Crater on January 25, 2004.</li>
+            <li><strong>Discovery.</strong> The rover found small hematite spheres nicknamed blueberries. The mineral deposits helped scientists reconstruct the region’s wet history.</li>
+            <li><strong>Design.</strong> Solar panels supplied power, and a rock abrasion tool exposed fresh surfaces for inspection.</li>
+          </ul>
+          <p><a href="https://www.jpl.nasa.gov/missions/mars-exploration-rover-opportunity-mer/">NASA JPL’s Opportunity mission</a></p>
+        </article>
+
+        <article class="post">
+          <header>
+            <figure>
+              <img
+                src="https://d2pn8kiwq2w21t.cloudfront.net/images/missionswebmer.height-1024.jpg"
+                alt="Artist’s rendering of the Spirit Mars Exploration Rover with its solar panels extended"
+                loading="lazy">
+              <figcaption>
+                <a href="https://www.jpl.nasa.gov/missions/mars-exploration-rover-spirit-mer-spirit/">Illustration source: NASA Jet Propulsion Laboratory</a>
+              </figcaption>
+            </figure>
+            <h3>Spirit</h3>
+          </header>
+
+          <p>Spirit, Opportunity’s twin, searched for signs of ancient water in and around the Columbia Hills.</p>
+          <ul>
+            <li><strong>Launch and landing.</strong> Launched June 10, 2003, and landed in Gusev Crater on January 4, 2004.</li>
+            <li><strong>Discovery.</strong> A dragging wheel exposed silica-rich soil near Home Plate, a clue that hot water or steam may once have interacted with the ground.</li>
+            <li><strong>Design.</strong> Spirit used six wheels to cross rocky terrain and a mast-mounted panoramic camera to photograph its surroundings.</li>
+          </ul>
+          <p><a href="https://www.jpl.nasa.gov/missions/mars-exploration-rover-spirit-mer-spirit/">NASA JPL’s Spirit mission</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mission-background" aria-labelledby="background-heading">
+      <div class="container background-grid">
+        <div>
+          <h2 id="background-heading">Background</h2>
+          <p>NASA’s rover program began with Sojourner. Spirit and Opportunity took mobile geology farther, and Curiosity brought instruments that could analyze rock samples on board.</p>
+          <p><a href="https://science.nasa.gov/mars/">Explore more Mars science from NASA</a></p>
+        </div>
+
         <table>
-  <tbody>
-    <tr>
-      <td>Sojourner</td>
-      <td>December 4, 1996</td>
-    </tr>
-    <tr>
-      <td>Spirit (MER-A)</td>
-      <td>June 10, 2003</td>
-    </tr>
-    <tr>
-      <td>Opportunity (MER-B)</td>
-      <td>July 7, 2003</td>
-    </tr>
-    <tr>
-      <td>Curiosity</td>
-      <td>November 26, 2011</td>
-    </tr>
-    <tr>
-      <td>Perseverance</td>
-      <td>July 30, 2020</td>
-    </tr>
-  </tbody>
+          <caption>Featured rover launch dates</caption>
+          <thead>
+            <tr>
+              <th scope="col">Rover</th>
+              <th scope="col">Launch date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Spirit</th>
+              <td><time datetime="2003-06-10">June 10, 2003</time></td>
+            </tr>
+            <tr>
+              <th scope="row">Opportunity</th>
+              <td><time datetime="2003-07-07">July 7, 2003</time></td>
+            </tr>
+            <tr>
+              <th scope="row">Curiosity</th>
+              <td><time datetime="2011-11-26">November 26, 2011</time></td>
+            </tr>
+          </tbody>
         </table>
-        <footer>Widget Footer</footer>
-      </article>
+      </div>
+    </section>
+
+    <section id="faq" class="container">
+      <h2>Frequently Asked Questions</h2>
+      <button type="button" id="faq-toggle" aria-controls="faq-answers" hidden>
+        Expand all answers
+      </button>
+
+      <div id="faq-answers">
+        <details>
+          <summary>Did the rovers find life on Mars?</summary>
+          <p>Curiosity found evidence that some past environments could have supported microbes. Finding conditions suitable for life is different from finding evidence of life itself.</p>
+        </details>
+
+        <details>
+          <summary>Why did Spirit and Opportunity land in different places?</summary>
+          <p>The two sites offered different clues about water. Gusev Crater might once have held a lake, while observations from orbit showed interesting mineral deposits at Meridiani Planum.</p>
+        </details>
+
+        <details>
+          <summary>How does Curiosity study rocks?</summary>
+          <p>Its arm can drill into a rock and deliver the powder to instruments inside the rover. The instruments help scientists learn what the rock is made of.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p><a href="mailto:tswallace@ualr.edu">Email the course instructor</a></p>
+      <p>This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+      <p>Class template by Thomas Wallace. Student exhibit by Xavier Givens.</p>
+      <p><a href="https://science.nasa.gov/photojournal/global-color-views-of-mars/">Header image credit: NASA/JPL/USGS</a></p>
+      <p><a href="../index.html">Back to course assignments</a></p>
     </div>
-  </aside>
-  <footer id="colophon" role="contentinfo">
-        <h6>&copy; 2026 Thomas Wallkace | <a href="mailto:tswallace@ualr.edu"> Report a Problem</a> | <p>This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
-     
-    </h6>
   </footer>
 </body>
-
 </html>
