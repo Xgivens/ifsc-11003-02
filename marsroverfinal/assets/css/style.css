@@ -1,0 +1,295 @@
+:root {
+  --navy: #0d192b;
+  --slate: #172a40;
+  --teal: #00635d;
+  --mint: #a8f3e6;
+  --ice: #f2f7fb;
+  --white: #ffffff;
+  --line: #c7d9e4;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ice);
+  color: var(--slate);
+  font-family: "Lato", sans-serif;
+  line-height: 1.65;
+}
+
+.container {
+  width: min(100% - 2rem, 1060px);
+  margin-inline: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-family: "Goldman", sans-serif;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--teal);
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px var(--teal);
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  transform: translateY(-200%);
+  padding: 0.5rem 1rem;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Header and navigation */
+
+header.primary {
+  padding: clamp(3.5rem, 9vw, 7rem) 1rem;
+  background:
+    linear-gradient(#0d192bb8, #0d192be8),
+    url("https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07997/PIA07997.jpg?fit=clip&h=1536&w=1536")
+    center 66% / cover no-repeat var(--navy);
+  color: var(--white);
+  text-align: center;
+}
+
+.primary h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.6rem, 8vw, 5rem);
+  text-shadow: 0 2px 8px var(--navy);
+}
+
+.tagline {
+  margin: 0 0 1.75rem;
+  font-size: clamp(1.15rem, 3vw, 1.45rem);
+}
+
+.primary nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.primary nav a,
+.hero-cta {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--slate);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.primary nav a:hover,
+.hero-cta {
+  background: var(--mint);
+  color: var(--navy);
+}
+
+.hero-cta {
+  margin-top: 1.5rem;
+  border-color: var(--mint);
+  font-weight: 700;
+}
+
+.hero-cta:hover {
+  background: var(--white);
+}
+
+/* Main content and rover cards */
+
+#content,
+#articles,
+.mission-background,
+#faq,
+#contact {
+  padding-block: clamp(2.25rem, 6vw, 4.5rem);
+}
+
+#content {
+  max-width: 70ch;
+}
+
+#content h2,
+#faq h2,
+.post h3 {
+  color: var(--teal);
+}
+
+#articles {
+  background: var(--navy);
+}
+
+.rover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.rover-grid > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0.25rem;
+  color: var(--white);
+}
+
+.post {
+  padding: 1rem;
+  border-radius: 0.85rem;
+  background: var(--white);
+}
+
+.post h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.45rem;
+}
+
+.post figure {
+  margin: 0;
+}
+
+.post img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 0.5rem;
+  background: var(--navy);
+}
+
+.post figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.post ul {
+  padding-inline-start: 1.2rem;
+}
+
+.post li + li {
+  margin-top: 0.6rem;
+}
+
+/* Timeline */
+
+.mission-background {
+  background: var(--white);
+}
+
+.background-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 0.45rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.65rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+thead {
+  background: var(--slate);
+  color: var(--white);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--ice);
+}
+
+/* FAQ and footer */
+
+#faq-toggle {
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--teal);
+  color: var(--white);
+  font: inherit;
+  cursor: pointer;
+}
+
+#faq-toggle:hover {
+  background: var(--navy);
+}
+
+details {
+  margin-bottom: 0.65rem;
+  padding: 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--white);
+}
+
+summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#contact {
+  background: var(--navy);
+  color: var(--white);
+}
+
+#contact a {
+  color: var(--mint);
+}
+
+#contact p {
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 800px) {
+  .rover-grid,
+  .background-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  th,
+  td {
+    padding-inline: 0.35rem;
+    font-size: 0.9rem;
+  }
+}
